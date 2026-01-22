@@ -27,7 +27,8 @@ SQLite (database)
 Pydantic (validation)
 
 
-Project Structure
+-->Project Structure -->
+
 career-mitra-assignment/
 ├── backend/
 │   ├── app/
